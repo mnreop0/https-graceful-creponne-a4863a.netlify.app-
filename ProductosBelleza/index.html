@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow Beauty | Inicio</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Glow Beauty</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Inicio</a></li>
+            <li><a href="productos.html#labios">Labios</a></li>
+            <li><a href="productos.html#ojos">Ojos</a></li>
+            <li><a href="productos.html#skincare">Skincare</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="favoritos.html">Favoritos <i class="fas fa-heart"></i></a></li>
+        </ul>
+        <div class="menu-icon" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <header class="hero" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?q=80&w=1200&auto=format&fit=crop');">
+        <div class="hero-content">
+            <h1>Descubre tu mejor versión</h1>
+            <p>Maquillaje y Skincare premium para resaltar tu belleza única.</p>
+            <a href="productos.html" class="btn">Explorar Colección</a>
+        </div>
+    </header>
+
+    <section class="info-bar">
+        <div class="info-item">
+            <i class="fas fa-truck"></i>
+            <h3>Envíos a todo México</h3>
+            <p>Gratis en compras mayores a $999</p>
+        </div>
+        <div class="info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <h3>Visítanos en Tienda</h3>
+            <p>Av. Reforma 222, CDMX</p>
+        </div>
+        <div class="info-item">
+            <i class="fas fa-credit-card"></i>
+            <h3>Pago Seguro</h3>
+            <p>Tarjetas, Transferencia y Efectivo</p>
+        </div>
+    </section>
+
+    <section class="about container">
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 40px; justify-content: center;">
+            <div style="flex: 1; min-width: 300px;">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdd403348?q=80&w=800&auto=format&fit=crop" 
+                     alt="Productos Aesthetic" 
+                     style="width: 100%; border-radius: 15px; box-shadow: 0 10px 20px rgba(0,0,0,0.15);">
+            </div>
+            <div style="flex: 1; min-width: 300px; text-align: left;">
+                <h2 class="section-title" style="margin-top: 0;">Nuestra Esencia</h2>
+                <p style="font-size: 1.1rem; line-height: 1.8;">
+                    En <strong>Glow Beauty</strong> creemos que la belleza debe ser divertida, limpia y accesible. 
+                    Nacimos en el corazón de la Ciudad de México con la misión de traer los mejores productos 
+                    <em>Cruelty Free</em>.
+                </p>
+                <p style="margin-top: 15px;">
+                    <i class="fas fa-check-circle" style="color: var(--primary-color);"></i> Productos 100% Originales<br>
+                    <i class="fas fa-check-circle" style="color: var(--primary-color);"></i> Asesoría Personalizada<br>
+                    <i class="fas fa-check-circle" style="color: var(--primary-color);"></i> Garantía de Satisfacción
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="container">
+        <h2 class="section-title">Lo más vendido</h2>
+        <div class="product-grid">
+             <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=500&auto=format&fit=crop" alt="Serum">
+                <h3>Serum de Vitamina C</h3>
+                <p class="price">$250.00</p>
+                <a href="productos.html#skincare" class="btn-fav" style="display:block; text-align:center; text-decoration:none;">Ver Detalles</a>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdd403348?q=80&w=500&auto=format&fit=crop" alt="Gloss">
+                <h3>Gloss Hidratante</h3>
+                <p class="price">$150.00</p>
+                <a href="productos.html#labios" class="btn-fav" style="display:block; text-align:center; text-decoration:none;">Ver Detalles</a>
+            </div>
+             <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1580870308892-4c2842e23d79?q=80&w=500&auto=format&fit=crop" alt="Crema">
+                <h3>Crema de Noche</h3>
+                <p class="price">$410.00</p>
+                <a href="productos.html#skincare" class="btn-fav" style="display:block; text-align:center; text-decoration:none;">Ver Detalles</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="quote-section">
+        <div class="quote-container">
+            <i class="fas fa-quote-left quote-icon"></i>
+            <p class="quote-text">"El mejor filtro es una piel sana. Invierte en ti, brilla desde dentro y deja que el maquillaje sea solo tu accesorio de diversión."</p>
+            <span class="quote-author">Beauty Tips & Trends</span>
+        </div>
+    </section>
+
+    <section class="blog-section container">
+        <h2 class="section-title">Tips de Expertos</h2>
+        <div class="blog-grid">
+            <div class="blog-card">
+                <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=600&auto=format&fit=crop" alt="Rutina">
+                <div class="blog-text">
+                    <h3>El orden correcto de tu rutina</h3>
+                    <p>Leer más <i class="fas fa-arrow-right"></i></p>
+                </div>
+            </div>
+            <div class="blog-card">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdd403348?q=80&w=600&auto=format&fit=crop" alt="Labios">
+                <div class="blog-text">
+                    <h3>Cómo lograr unos labios perfectos</h3>
+                    <p>Leer más <i class="fas fa-arrow-right"></i></p>
+                </div>
+            </div>
+             <div class="blog-card">
+                <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?q=80&w=600&auto=format&fit=crop" alt="Piel">
+                <div class="blog-text">
+                    <h3>Hidratación vs Humectación</h3>
+                    <p>Leer más <i class="fas fa-arrow-right"></i></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <h2 class="section-title">Ellas nos aman</h2>
+        <div class="testimonial-grid container">
+            <div class="testimonial-card">
+                <div class="testimonial-user">
+                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=100&auto=format&fit=crop" alt="Ana">
+                    <div>
+                        <h4>Ana García</h4>
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    </div>
+                </div>
+                <p>"¡El envío fue rapidísimo! Los productos llegaron en perfecto estado. Definitivamente volveré a comprar."</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-user">
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=100&auto=format&fit=crop" alt="Sofia">
+                    <div>
+                        <h4>Sofía M.</h4>
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                    </div>
+                </div>
+                <p>"Me encanta que sean cruelty-free. El serum de vitamina C cambió mi piel en dos semanas. ¡Súper recomendado!"</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-user">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=100&auto=format&fit=crop" alt="Valeria">
+                    <div>
+                        <h4>Valeria R.</h4>
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    </div>
+                </div>
+                <p>"La atención al cliente por WhatsApp fue excelente, me ayudaron a elegir mi tono. Gracias Glow Beauty."</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="certifications">
+        <div class="cert-grid">
+            <div class="cert-item">
+                <i class="fas fa-paw"></i>
+                <h3>Cruelty Free</h3>
+            </div>
+            <div class="cert-item">
+                <i class="fas fa-leaf"></i>
+                <h3>100% Vegano</h3>
+            </div>
+            <div class="cert-item">
+                <i class="fas fa-flask"></i>
+                <h3>Dermatológico</h3>
+            </div>
+            <div class="cert-item">
+                <i class="fas fa-recycle"></i>
+                <h3>Eco-Friendly</h3>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div>
+            <h3>Glow Beauty</h3>
+            <p>Tu destino número uno para productos de belleza y cuidado de la piel en México.</p>
+        </div>
+        <div>
+            <h3>Enlaces Rápidos</h3>
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Catálogo</a>
+            <a href="contacto.html">Contacto</a>
+        </div>
+        <div>
+            <h3>Contáctanos</h3>
+            <p><i class="fas fa-map-pin"></i> Av. Paseo de la Reforma 222, CDMX</p>
+            <p><i class="fas fa-phone"></i> +52 55 1234 5678</p>
+            <div class="socials">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 Glow Beauty. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

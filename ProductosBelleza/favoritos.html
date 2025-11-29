@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow Beauty | Mis Favoritos</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Glow Beauty</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html">Maquillaje</a></li>
+            <li><a href="productos.html#skincare">Skincare</a></li>
+            <li><a href="productos.html#ofertas">Ofertas</a></li>
+            <li><a href="favoritos.html" class="active">Favoritos <i class="fas fa-heart"></i></a></li>
+        </ul>
+        <div class="menu-icon" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <section class="container" style="min-height: 60vh;">
+        <h2>Mis Productos Favoritos</h2>
+        <p>Aquí están los productos que has guardado.</p>
+        
+        <div class="product-grid" id="favorites-container">
+            </div>
+
+        <button onclick="clearFavorites()" class="btn" style="background-color: #ff4d4d; margin-top: 20px;">Borrar Lista</button>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Glow Beauty. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Script específico para cargar favoritos al abrir esta página
+        document.addEventListener('DOMContentLoaded', displayFavorites);
+    </script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow Beauty | Catálogo Completo</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Glow Beauty</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="#labios">Labios</a></li>
+            <li><a href="#ojos">Ojos</a></li>
+            <li><a href="#rostro">Rostro</a></li>
+            <li><a href="#skincare">Skincare</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="favoritos.html">Favoritos <i class="fas fa-heart"></i></a></li>
+        </ul>
+        <div class="menu-icon" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <section class="slider-container" id="ofertas">
+        <h2 style="text-align: center; margin-bottom: 20px; color: var(--primary-color);">🔥 Ofertas del Mes</h2>
+        <div class="slider">
+            <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('https://images.unsplash.com/photo-1556228578-0d85b1a4d571?q=80&w=1200&auto=format&fit=crop');">
+                <div class="slide-text">
+                    <span style="font-size: 1.5rem; display: block; color: #333;">Rutina Completa</span>
+                    <span style="font-size: 2.5rem; font-weight: bold; color: #d63384;">30% DE DESCUENTO</span>
+                </div>
+            </div>
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('https://images.unsplash.com/photo-1586495777744-4413f21062fa?q=80&w=1200&auto=format&fit=crop');">
+                <div class="slide-text">
+                    <span style="font-size: 1.5rem; display: block; color: #333;">Labiales Matte</span>
+                    <span style="font-size: 2.5rem; font-weight: bold; color: #d63384;">COMPRA 2 Y LLEVATE 3</span>
+                </div>
+            </div>
+             <button class="prev" onclick="moveSlide(-1)">&#10094;</button>
+            <button class="next" onclick="moveSlide(1)">&#10095;</button>
+        </div>
+    </section>
+
+    <section class="products container" id="labios">
+        <h2 class="section-title">Labios</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1625093742435-09d6a74b1e35?q=80&w=500&auto=format&fit=crop" alt="Labial Rojo">
+                <h3>Labial Rojo Velvet</h3>
+                <p class="price">$180.00</p>
+                <button class="btn-fav" onclick="addToFavorites('Labial Rojo Velvet', 180, 'https://images.unsplash.com/photo-1625093742435-09d6a74b1e35?q=80&w=500&auto=format&fit=crop')">
+                    Agregar a Favoritos <i class="far fa-heart"></i>
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdd403348?q=80&w=500&auto=format&fit=crop" alt="Gloss">
+                <h3>Gloss Hidratante Rosa</h3>
+                <p class="price">$150.00</p>
+                <button class="btn-fav" onclick="addToFavorites('Gloss Hidratante Rosa', 150, 'https://images.unsplash.com/photo-1596462502278-27bfdd403348?q=80&w=500&auto=format&fit=crop')">
+                    Agregar a Favoritos <i class="far fa-heart"></i>
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?q=80&w=500&auto=format&fit=crop" alt="Kit Labiales">
+                <h3>Kit de Labiales Nude</h3>
+                <p class="price">$450.00</p>
+                <button class="btn-fav" onclick="addToFavorites('Kit de Labiales Nude', 450, 'https://images.unsplash.com/photo-1586495777744-4413f21062fa?q=80&w=500&auto=format&fit=crop')">
+                    Agregar a Favoritos <i class="far fa-heart"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="products container" id="ojos">
+        <h2 class="section-title">Ojos</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1631730486784-5456119f69ae?q=80&w=500&auto=format&fit=crop" alt="Mascara">
+                <h3>Máscara Voluminizadora</h3>
+                <p class="price">$210.00</p>
+                <button class="btn-fav" onclick="addToFavorites('Máscara Voluminizadora', 210, 'https://images.unsplash.com/photo-1631730486784-5456119f69ae?q=80&w=500&auto=format&fit=crop')">
+                    Agregar a Favoritos <i class="far fa-heart"></i>
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1515688594390-b649af70d282?q=80&w=500&auto=format&fit=crop" alt="Paleta Sombras">
+                <h3>Paleta de Sombras Golden</h3>
+                <p class="price">$450.00</p>
+                <button class="btn-fav" onclick="addToFavorites('Paleta de Sombras Golden', 450, 'https://images.unsplash.com/photo-1515688594390-b649af70d282?q=80&w=500&auto=format&fit=crop')">
+                    Agregar a Favoritos <i class="far fa-heart"></i>
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1597225244660-1563843938e6?q=80&w=500&auto=format&fit=crop" alt="Delineador">
+                <h3>Delineador Líquido Negro</h3>
+                <p class="price">$120.00</p>
+                <button class="btn-fav" onclick="addToFavorites('Delineador Líquido Negro', 120, 'https://images.unsplash.com/photo-1597225244660-1563843938e6?q=80&w=500&auto=format&fit=crop')">
+                    Agregar a Favoritos <i class="far fa-heart"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="products container" id="rostro">
+        <h2 class="section-title">Rostro</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=500&auto=format&fit=crop" alt="Base">
+                <h3>Base Líquida Mate</h3>
+                <p class="price">$320.00</p>
+                <button class="btn-fav" onclick="addToFavorites('Base Líquida Mate', 320, 'https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=500&auto=format&fit=crop')">
+                    Agregar a Favoritos <i class="far fa-heart"></i>
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?q=80&w=500&auto=format&fit=crop" alt="Polvo">
+                <h3>Polvo Compacto Traslúcido</h3>
+                <p class="price">$280.00</p>
+                <button class="btn-fav" onclick="addToFavorites('Polvo Compacto Traslúcido', 280, 'https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?q=80&w=500&auto=format&fit=crop')">
+                    Agregar a Favoritos <i class="far fa-heart"></i>
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdd403348?q=80&w=500&auto=format&fit=crop" alt="Rubor">
+                <h3>Rubor en Crema Peach</h3>
+                <p class="price">$190.00</p>
+                <button class="btn-fav" onclick="addToFavorites('Rubor en Crema Peach', 190, 'https://images.unsplash.com/photo-1596462502278-27bfdd403348?q=80&w=500&auto=format&fit=crop')">
+                    Agregar a Favoritos <i class="far fa-heart"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="products container" id="skincare">
+        <h2 class="section-title">Skincare (Cuidado de la Piel)</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=500&auto=format&fit=crop" alt="Serum">
+                <h3>Serum de Vitamina C</h3>
+                <p class="price">$250.00</p>
+                <button class="btn-fav" onclick="addToFavorites('Serum de Vitamina C', 250, 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=500&auto=format&fit=crop')">
+                    Agregar a Favoritos <i class="far fa-heart"></i>
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1608248597279-f99d160bfbc8?q=80&w=500&auto=format&fit=crop" alt="Mascarilla">
+                <h3>Mascarilla de Arcilla</h3>
+                <p class="price">$120.00</p>
+                <button class="btn-fav" onclick="addToFavorites('Mascarilla de Arcilla', 120, 'https://images.unsplash.com/photo-1608248597279-f99d160bfbc8?q=80&w=500&auto=format&fit=crop')">
+                    Agregar a Favoritos <i class="far fa-heart"></i>
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1580870308892-4c2842e23d79?q=80&w=500&auto=format&fit=crop" alt="Crema">
+                <h3>Crema de Noche Reparadora</h3>
+                <p class="price">$410.00</p>
+                <button class="btn-fav" onclick="addToFavorites('Crema de Noche Reparadora', 410, 'https://images.unsplash.com/photo-1580870308892-4c2842e23d79?q=80&w=500&auto=format&fit=crop')">
+                    Agregar a Favoritos <i class="far fa-heart"></i>
+                </button>
+            </div>
+            
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?q=80&w=500&auto=format&fit=crop" alt="Protector">
+                <h3>Protector Solar FPS 50</h3>
+                <p class="price">$290.00</p>
+                <button class="btn-fav" onclick="addToFavorites('Protector Solar FPS 50', 290, 'https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?q=80&w=500&auto=format&fit=crop')">
+                    Agregar a Favoritos <i class="far fa-heart"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="products container" id="accesorios">
+        <h2 class="section-title">Accesorios</h2>
+        <div class="product-grid">
+             <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1522338242992-e1a54906a8da?q=80&w=500&auto=format&fit=crop" alt="Brochas">
+                <h3>Set de Brochas Pro</h3>
+                <p class="price">$550.00</p>
+                <button class="btn-fav" onclick="addToFavorites('Set de Brochas Pro', 550, 'https://images.unsplash.com/photo-1522338242992-e1a54906a8da?q=80&w=500&auto=format&fit=crop')">
+                    Agregar a Favoritos <i class="far fa-heart"></i>
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?q=80&w=500&auto=format&fit=crop" alt="Esponja">
+                <h3>Esponja de Maquillaje</h3>
+                <p class="price">$80.00</p>
+                <button class="btn-fav" onclick="addToFavorites('Esponja de Maquillaje', 80, 'https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?q=80&w=500&auto=format&fit=crop')">
+                    Agregar a Favoritos <i class="far fa-heart"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div>
+            <h3>Glow Beauty</h3>
+            <p>Tu destino número uno para productos de belleza y cuidado de la piel en México.</p>
+        </div>
+        <div>
+            <h3>Enlaces Rápidos</h3>
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Catálogo</a>
+            <a href="contacto.html">Contacto</a>
+        </div>
+        <div>
+            <h3>Contáctanos</h3>
+            <p><i class="fas fa-map-pin"></i> Av. Paseo de la Reforma 222, CDMX</p>
+            <p><i class="fas fa-phone"></i> +52 55 1234 5678</p>
+            <div class="socials">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 Glow Beauty. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

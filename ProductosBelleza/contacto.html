@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow Beauty | Contacto</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Glow Beauty</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html#maquillaje">Maquillaje</a></li>
+            <li><a href="productos.html#skincare">Skincare</a></li>
+            <li><a href="contacto.html" class="active">Contacto</a></li>
+            <li><a href="favoritos.html">Favoritos <i class="fas fa-heart"></i></a></li>
+        </ul>
+        <div class="menu-icon" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <section class="container form-container">
+        <h2>Únete a nosotros</h2>
+        <p>Regístrate para recibir novedades o envíanos tus dudas.</p>
+        
+        <form id="contactForm" onsubmit="simularEnvio(event)">
+            <div class="form-group">
+                <label>Nombre:</label>
+                <input type="text" placeholder="Tu nombre" required>
+            </div>
+            <div class="form-group">
+                <label>Correo Electrónico:</label>
+                <input type="email" placeholder="tucorreo@ejemplo.com" required>
+            </div>
+            <div class="form-group">
+                <label>Mensaje o Comentario:</label>
+                <textarea rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+            </div>
+            <button type="submit" class="btn">Enviar Mensaje</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Glow Beauty. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
